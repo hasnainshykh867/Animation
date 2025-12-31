@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.road{
+    position: relative;
+    height: 700px;
+    width: 100%;
+    background-image: url(background.jpg);
+    background-repeat: repeat-x;
+    background-size: cover;
+    animation: roadMove 4s linear infinite;
+    overflow: hidden;
+}
+
+
+@keyframes roadMove {
+    from {
+        background-position-x: 0;
+    }
+    to {
+        background-position-x: -2000px;
+    }
+}
+
+
+.car{
+    position: absolute;
+    bottom: 80px;
+    left: 40%;
+}
+
+.car-body{
+    width: 600px;
+}
+
+
+.tyre{
+    position: absolute;
+    width: 130px;
+    animation: tyreRotate 0.8s linear infinite;
+}
+
+
+.tyre-front{
+    bottom: 64px;
+    left: 405px;
+}
+
+.tyre-back{
+    bottom: 64px;
+    left: 80px;
+}
+
+@keyframes tyreRotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
